@@ -22,7 +22,7 @@ title: Dr. John Smith
 ### Conference on Machine Learning (COML 2026)
 **Ipsum Lorem is all you need**
 - Status: **Accepted** (Oral Presentation)
-- Code: [GitHub Repository](https://github.com/tripleehin/ipsum-lorem-all-you-need)
+- Code: [GitHub Repository](https://github.com/mcptest-user/ipsum-lorem-all-you-need)
 - Camera-ready deadline: 2026-07-03
 
 ### COML Workshop on Large Language Models (COMLW 2026)
